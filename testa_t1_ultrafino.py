@@ -40,8 +40,8 @@ for T1 in [1.00, 1.01, 1.02, 1.03, 1.04, 1.05, 1.06, 1.07, 1.08, 1.09,
     
     # Marca o melhor com um asterisco
     if diferenca < 0.5:
-        print(f"T1 = {T1:.2f}  →  {pct:.2f}%  (diferença: {diferenca:.2f}%)  ✅ MELHOR!")
+        print(f"T1 = {T1:.2f}  →  {pct:.2f}%  (diferença: {diferenca:.2f}%)")
     elif diferenca < 1.0:
-        print(f"T1 = {T1:.2f}  →  {pct:.2f}%  (diferença: {diferenca:.2f}%)  👍 BOM")
+        print(f"T1 = {T1:.2f}  →  {pct:.2f}%  (diferença: {diferenca:.2f}%)")
     else:
         print(f"T1 = {T1:.2f}  →  {pct:.2f}%  (diferença: {diferenca:.2f}%)")
