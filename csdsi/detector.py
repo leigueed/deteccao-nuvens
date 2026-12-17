@@ -10,12 +10,15 @@ from csdsi.indices import (
 
 
 def calcular_estatisticas_ci2(pasta):
-    # Calcula a média e o maior valor de CI2 da cena. Essas estatísticas servem de base para definir o limiar T2
+    """Calcula a média e o máximo do CI2 da cena (apenas pixels válidos).
+
+    As estatísticas são usadas para definir o limiar T2 de cada cena.
+    """
     bandas = localizar_bandas(pasta)
 
     soma_ci2 = 0.0
     quantidade_validos = 0
-    max_ci2 = -np.inf
+    max_ci2 = None
 
     with (
         rasterio.open(bandas["blue"]) as blue_src,
@@ -25,69 +28,33 @@ def calcular_estatisticas_ci2(pasta):
     ):
         # Processa um bloco por vez para reduzir o uso de memória
         for _, window in blue_src.block_windows(1):
-            blue = blue_src.read(
-                1,
-                window=window,
-            ).astype(np.float32)
+            blue = blue_src.read(1, window=window).astype(np.float32)
+            green = green_src.read(1, window=window).astype(np.float32)
+            red = red_src.read(1, window=window).astype(np.float32)
+            nir = nir_src.read(1, window=window).astype(np.float32)
 
-            green = green_src.read(
-                1,
-                window=window,
-            ).astype(np.float32)
-
-            red = red_src.read(
-                1,
-                window=window,
-            ).astype(np.float32)
-
-            nir = nir_src.read(
-                1,
-                window=window,
-            ).astype(np.float32)
-
-            pixels_validos = calcular_pixels_validos(
-                blue,
-                green,
-                red,
-                nir,
-            )
-
+            pixels_validos = calcular_pixels_validos(blue, green, red, nir)
             if not np.any(pixels_validos):
                 continue
 
             # Considera somente os valores de CI2 associados a pixels válidos
-            ci2 = calcular_ci2(
-                blue,
-                green,
-                red,
-                nir,
-            )
-
+            ci2 = calcular_ci2(blue, green, red, nir)
             valores_validos = ci2[pixels_validos]
 
-            soma_ci2 += np.sum(
-                valores_validos,
-                dtype=np.float64,
-            )
+            soma_ci2 += float(np.sum(valores_validos, dtype=np.float64))
+            quantidade_validos += int(valores_validos.size)
 
-            quantidade_validos += valores_validos.size
+            max_bloco = float(np.max(valores_validos))
+            if max_ci2 is None or max_bloco > max_ci2:
+                max_ci2 = max_bloco
 
-            max_ci2 = max(
-                max_ci2,
-                np.max(valores_validos),
-            )
-
-    if quantidade_validos == 0:
-        raise RuntimeError("Nenhum pixel válido encontrado.")
+    if quantidade_validos == 0 or max_ci2 is None:
+        raise RuntimeError("Nenhum pixel válido encontrado para calcular estatísticas do CI2.")
 
     # A média é calculada globalmente, usando todos os pixels válidos da cena
     media_ci2 = soma_ci2 / quantidade_validos
 
-    return (
-        media_ci2,
-        max_ci2,
-        quantidade_validos,
-    )
+    return media_ci2, max_ci2, quantidade_validos
 
 
 def calcular_t2(media_ci2, max_ci2, t2_coef):
