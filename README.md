@@ -44,8 +44,15 @@ O `T2` é calculado para cada cena a partir da média e do maior valor de CI2:
 T2 = média_CI2 + t2_coef * (máximo_CI2 - média_CI2)
 ```
 
-O projeto testa diferentes valores de `t2_coef` e seleciona aquele que produz,
-em média, a menor diferença em relação ao `cloud_cover` do catálogo.
+O projeto testa os seguintes valores de `t2_coef`:
+
+```text
+1/10, 1/9, 1/8, 1/7, 1/6, 1/5, 1/4, 1/3, 1/2
+```
+
+Para cada valor, a cobertura CSD-SI é comparada com o `cloud_cover` do
+catálogo. O coeficiente selecionado é o que produz, em média, a menor
+diferença absoluta em relação à referência.
 
 ## Fluxo do projeto
 
@@ -125,6 +132,16 @@ deteccao-nuvens/
 - `analise/cobertura.py`: executa os testes por cena e gera o ranking global.
 - `analise/validacao_cmask.py`: gera máscaras e compara os resultados com a CMASK.
 - `main.py`: coordena a análise exploratória de todas as cenas.
+
+## TCC
+
+Esse projeto foi meu objeto de estudo do Trabalho de Conclusão de Curso (TCC) no curso superior em Tecnologia em Análise e Desenvolvimento de Sistemas. Você pode visualizar o PDF neste [link](docs/TCC_EDUARDA_VITÓRIA_LEIGUE_DE_LIMA.pdf).
+
+- Repositório institucional (IFRO): [Trabalho de Conclusão de Curso](http://repositorio.ifro.edu.br/handle/123456789/3017)
+
+## Contribuição
+
+Convido qualquer pessoa a participar contribuindo com código, relatando bugs, escrevendo documentação, criando tutoriais e discutindo o futuro deste projeto.
 
 ## Dependências principais
 
