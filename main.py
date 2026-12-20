@@ -1,4 +1,5 @@
 import gc
+import json
 import os
 
 from analise.cobertura import (
@@ -106,6 +107,37 @@ def main():
     melhor_aproximacao = ranking[0]
     melhor_coef = melhor_aproximacao["t2_coef"]
 
+    saida = {
+        "t1": T1,
+        "valores_t2_coef": [float(valor) for valor in VALORES_T2_COEF],
+        "ranking": [
+            {
+                "t2_coef": float(item["t2_coef"]),
+                "diferenca_media_pp": float(item["diferenca_media"]),
+            }
+            for item in ranking
+        ],
+        "melhor_t2_coef": float(melhor_coef),
+        "melhor_diferenca_media_pp": float(melhor_aproximacao["diferenca_media"]),
+        "resultados_por_cena": [
+            {
+                "cena": resultado["cena"],
+                "cloud_cover_catalogo": float(resultado["cloud_cover_catalogo"]),
+                "t1": float(resultado["t1"]),
+                "t2_coef": float(resultado["t2_coef"]),
+                "t2": float(resultado["t2"]),
+                "cobertura_csdsi": float(resultado["cobertura_csdsi"]),
+                "diferenca_cloud_cover_pp": float(resultado["diferenca_cloud_cover"]),
+            }
+            for resultado in resultados_globais
+        ],
+    }
+
+    os.makedirs("resultados", exist_ok=True)
+    caminho_saida = os.path.join("resultados", "resultados_t2_coef.json")
+    with open(caminho_saida, "w", encoding="utf-8") as arquivo:
+        json.dump(saida, arquivo, ensure_ascii=False, indent=2)
+
     print("\n")
     print("=" * 90)
     print("COEFICIENTE COM MENOR DIFERENÇA ", "MÉDIA PARA O cloud_cover")
@@ -128,6 +160,8 @@ def main():
                 f"Diferença="
                 f"{resultado['diferenca_cloud_cover']:.2f} p.p."
             )
+
+    print(f"\nResultados salvos em: {caminho_saida}")
 
 
 if __name__ == "__main__":

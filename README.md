@@ -44,6 +44,8 @@ O `T2` é calculado para cada cena a partir da média e do maior valor de CI2:
 T2 = média_CI2 + t2_coef * (máximo_CI2 - média_CI2)
 ```
 
+A função que implementa esse cálculo é `calcular_t2` em `csdsi/detector.py`.
+
 O projeto testa os seguintes valores de `t2_coef`:
 
 ```text
@@ -69,7 +71,8 @@ diferença absoluta em relação à referência.
 
 Ao final, os resultados de todas as cenas são agrupados por coeficiente e
 ordenados pela diferença média. O primeiro item do ranking é a configuração
-com melhor aproximação global ao catálogo.
+com melhor aproximação global ao catálogo. Os resultados também são salvos em
+`resultados/resultados_t2_coef.json` (ranking e valores por cena/coeficiente).
 
 ### Validação com CMASK
 
