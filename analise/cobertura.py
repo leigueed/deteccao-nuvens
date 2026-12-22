@@ -1,3 +1,5 @@
+import time
+
 import numpy as np
 
 from csdsi.detector import (
@@ -27,6 +29,10 @@ def analisar_cena(
     # Testa cada coeficiente de T2 para descobrir qual aproxima melhor
     # a cobertura CSD-SI do valor informado pelo catálogo
     for t2_coef in valores_t2_coef:
+        # Mede o tempo de processamento de cada coeficiente com perf_counter,
+        # relógio monotônico indicado para medir intervalos curtos
+        inicio = time.perf_counter()
+
         # O valor final de T2 depende das estatísticas da cena e do
         # coeficiente atualmente testado
         t2 = calcular_t2(
@@ -47,6 +53,8 @@ def analisar_cena(
         # do catálogo, em pontos percentuais
         diferenca = abs(cobertura_csdsi - cloud_cover_catalogo)
 
+        tempo_processamento = time.perf_counter() - inicio
+
         # Guarda todos os valores usados no teste para análise depois
         resultado = {
             "cena": nome_cena,
@@ -56,6 +64,7 @@ def analisar_cena(
             "t2": t2,
             "cobertura_csdsi": cobertura_csdsi,
             "diferenca_cloud_cover": diferenca,
+            "tempo_processamento_s": tempo_processamento,
         }
 
         resultados.append(resultado)
@@ -66,7 +75,8 @@ def analisar_cena(
             f"T2={t2:8.2f} | "
             f"CSD-SI={cobertura_csdsi:6.2f}% | "
             f"cloud_cover={cloud_cover_catalogo:6.2f}% | "
-            f"Diferença={diferenca:6.2f} p.p."
+            f"Diferença={diferenca:6.2f} p.p. | "
+            f"[tempo] {tempo_processamento:.2f}s"
         )
 
     return resultados

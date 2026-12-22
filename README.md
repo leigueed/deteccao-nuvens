@@ -87,10 +87,22 @@ compara-a espacialmente com a CMASK e calcula:
 - precisão;
 - recall;
 - F1-score;
-- IoU.
+- IoU;
+- tempo de processamento, medido com `time.perf_counter()`.
 
 Essa etapa permite avaliar não apenas a porcentagem total de nuvens, mas também
 quais pixels foram classificados corretamente.
+
+## Tempo de processamento
+
+Os tempos de execução são medidos com `time.perf_counter()` (relógio monotônico
+do Python) e exibidos no terminal com o prefixo `[tempo]`. São registrados:
+
+- tempo de cada coeficiente `t2_coef` na análise exploratória;
+- tempo total de cada cena e da análise exploratória completa;
+- tempo de validação de cada cena CMASK e da validação completa.
+
+Os valores também são salvos no JSON de resultados, em `tempos_processamento_s`.
 
 ## Representação das máscaras
 

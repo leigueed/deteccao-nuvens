@@ -1,5 +1,6 @@
 import glob
 import os
+import time
 
 import numpy as np
 import rasterio
@@ -250,6 +251,8 @@ def comparar_com_cmask(caminho_csdsi, caminho_cmask):
 
 def validar_cena(nome, pasta):
     # Executa o ciclo completo de validação de uma cena e imprime os resultados da comparação CSD-SI x CMASK
+    inicio = time.perf_counter()
+
     print("=" * 70)
     print(f"VALIDAÇÃO - CENA {nome}")
     print("=" * 70)
@@ -310,7 +313,12 @@ def validar_cena(nome, pasta):
     print(f"Recall:   {resultado['recall'] * 100:.2f}%")
     print(f"F1-score: {resultado['f1'] * 100:.2f}%")
     print(f"IoU:      {resultado['iou'] * 100:.2f}%")
+
+    tempo_processamento = time.perf_counter() - inicio
+    print(f"[tempo] Validação da cena {nome}: {tempo_processamento:.2f}s")
     print()
+
+    resultado["tempo_processamento_s"] = tempo_processamento
 
     return resultado
 
@@ -325,12 +333,17 @@ if __name__ == "__main__":
 
     resultados = {}
 
+    # Mede o tempo total da validação com perf_counter
+    inicio_total = time.perf_counter()
+
     # Valida cada cena e guarda seus resultados para o resumo final
     for nome, pasta in CENAS.items():
         resultados[nome] = validar_cena(
             nome,
             pasta,
         )
+
+    tempo_total = time.perf_counter() - inicio_total
 
     print("=" * 85)
     print("RESUMO DA VALIDAÇÃO CSD-SI × CMASK")
@@ -359,3 +372,8 @@ if __name__ == "__main__":
             f"{r['f1'] * 100:>9.2f}%"
             f"{r['iou'] * 100:>9.2f}%"
         )
+
+    print("\nTempos de processamento:")
+    for nome, r in resultados.items():
+        print(f"{nome:<8} {r['tempo_processamento_s']:>10.2f}s")
+    print(f"{'Total':<8} {tempo_total:>10.2f}s")

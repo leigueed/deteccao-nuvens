@@ -1,6 +1,9 @@
 import gc
 import json
 import os
+import time
+
+import numpy as np
 
 from analise.cobertura import (
     analisar_cena,
@@ -19,8 +22,13 @@ def main():
     # dos coeficientes testados
     resultados_globais = []
 
+    # Mede o tempo total da análise exploratória com relógio monotônico
+    inicio_total = time.perf_counter()
+
     # Cada item de CENAS associa o nome da cena ao cloud_cover informado
     # pelo catálogo, que será usado como referência na comparação
+    tempos_por_cena = {}
+
     for indice, (
         nome_cena,
         cloud_cover_catalogo,
@@ -28,6 +36,7 @@ def main():
         CENAS.items(),
         start=1,
     ):
+        inicio_cena = time.perf_counter()
         print("\n")
         print("=" * 80)
         print(f"CENA {indice:02d}/08 - {nome_cena}")
@@ -73,6 +82,10 @@ def main():
         
         print(f"Diferença: {menor_diferenca['diferenca_cloud_cover']:.2f} p.p.")
 
+        tempo_cena = time.perf_counter() - inicio_cena
+        tempos_por_cena[nome_cena] = tempo_cena
+        print(f"[tempo] Cena {nome_cena}: {tempo_cena:.2f}s")
+
         gc.collect()
 
     # Com os resultados de todas as cenas, calcula a diferença média de cada
@@ -102,6 +115,8 @@ def main():
             f"{item['diferenca_media']:<20.2f}"
         )
 
+    tempo_total = time.perf_counter() - inicio_total
+
     # O primeiro item do ranking é o coeficiente que melhor representa,
     # em média, o cloud_cover informado no catálogo
     melhor_aproximacao = ranking[0]
@@ -119,6 +134,22 @@ def main():
         ],
         "melhor_t2_coef": float(melhor_coef),
         "melhor_diferenca_media_pp": float(melhor_aproximacao["diferenca_media"]),
+        "tempos_processamento_s": {
+            "total": tempo_total,
+            "por_cena": tempos_por_cena,
+            "por_coeficiente": {
+                str(t2_coef): float(
+                    np.mean(
+                        [
+                            resultado["tempo_processamento_s"]
+                            for resultado in resultados_globais
+                            if abs(resultado["t2_coef"] - t2_coef) < 1e-9
+                        ]
+                    )
+                )
+                for t2_coef in [float(valor) for valor in VALORES_T2_COEF]
+            },
+        },
         "resultados_por_cena": [
             {
                 "cena": resultado["cena"],
@@ -128,6 +159,7 @@ def main():
                 "t2": float(resultado["t2"]),
                 "cobertura_csdsi": float(resultado["cobertura_csdsi"]),
                 "diferenca_cloud_cover_pp": float(resultado["diferenca_cloud_cover"]),
+                "tempo_processamento_s": float(resultado["tempo_processamento_s"]),
             }
             for resultado in resultados_globais
         ],
@@ -161,6 +193,7 @@ def main():
                 f"{resultado['diferenca_cloud_cover']:.2f} p.p."
             )
 
+    print(f"[tempo] Análise exploratória completa: {tempo_total:.2f}s")
     print(f"\nResultados salvos em: {caminho_saida}")
 
 
