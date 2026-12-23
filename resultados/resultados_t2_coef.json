@@ -1,0 +1,800 @@
+{
+  "t1": 1.0,
+  "valores_t2_coef": [
+    0.1,
+    0.1111111111111111,
+    0.125,
+    0.14285714285714285,
+    0.16666666666666666,
+    0.2,
+    0.25,
+    0.3333333333333333,
+    0.5
+  ],
+  "ranking": [
+    {
+      "t2_coef": 0.1,
+      "diferenca_media_pp": 21.290579443072897
+    },
+    {
+      "t2_coef": 0.1111111111111111,
+      "diferenca_media_pp": 21.618846284450164
+    },
+    {
+      "t2_coef": 0.125,
+      "diferenca_media_pp": 22.024883831916824
+    },
+    {
+      "t2_coef": 0.14285714285714285,
+      "diferenca_media_pp": 22.544733908175726
+    },
+    {
+      "t2_coef": 0.16666666666666666,
+      "diferenca_media_pp": 23.227947288647492
+    },
+    {
+      "t2_coef": 0.2,
+      "diferenca_media_pp": 24.160877011849887
+    },
+    {
+      "t2_coef": 0.25,
+      "diferenca_media_pp": 25.52222804149999
+    },
+    {
+      "t2_coef": 0.3333333333333333,
+      "diferenca_media_pp": 27.757387923515584
+    },
+    {
+      "t2_coef": 0.5,
+      "diferenca_media_pp": 32.33196484136596
+    }
+  ],
+  "melhor_t2_coef": 0.1,
+  "melhor_diferenca_media_pp": 21.290579443072897,
+  "tempos_processamento_s": {
+    "total": 793.0858328900067,
+    "por_cena": {
+      "cena_01": 82.9192900309572,
+      "cena_02": 87.40693836496212,
+      "cena_03": 95.16828584996983,
+      "cena_04": 90.43463543104008,
+      "cena_05": 103.61768320796546,
+      "cena_06": 114.70824945101049,
+      "cena_07": 111.72820819797926,
+      "cena_08": 107.03780067106709
+    },
+    "por_coeficiente": {
+      "0.1": 8.736097910121316,
+      "0.1111111111111111": 9.423463787636138,
+      "0.125": 11.29973548160342,
+      "0.14285714285714285": 9.404420805367408,
+      "0.16666666666666666": 9.980055649546557,
+      "0.2": 9.939060940625495,
+      "0.25": 9.050098540014005,
+      "0.3333333333333333": 9.761849752510898,
+      "0.5": 9.649103529125568
+    }
+  },
+  "resultados_por_cena": [
+    {
+      "cena": "cena_01",
+      "cloud_cover_catalogo": 20.0,
+      "t1": 1.0,
+      "t2_coef": 0.1,
+      "t2": 338.58204626881235,
+      "cobertura_csdsi": 18.251155111166533,
+      "diferenca_cloud_cover_pp": 1.7488448888334673,
+      "tempo_processamento_s": 8.017668423941359
+    },
+    {
+      "cena": "cena_01",
+      "cloud_cover_catalogo": 20.0,
+      "t1": 1.0,
+      "t2_coef": 0.1111111111111111,
+      "t2": 347.031650635864,
+      "cobertura_csdsi": 18.12602215427513,
+      "diferenca_cloud_cover_pp": 1.8739778457248697,
+      "tempo_processamento_s": 7.969720889930613
+    },
+    {
+      "cena": "cena_01",
+      "cloud_cover_catalogo": 20.0,
+      "t1": 1.0,
+      "t2_coef": 0.125,
+      "t2": 357.59365609467864,
+      "cobertura_csdsi": 17.973729603977322,
+      "diferenca_cloud_cover_pp": 2.026270396022678,
+      "tempo_processamento_s": 7.988526609027758
+    },
+    {
+      "cena": "cena_01",
+      "cloud_cover_catalogo": 20.0,
+      "t1": 1.0,
+      "t2_coef": 0.14285714285714285,
+      "t2": 371.17337739886887,
+      "cobertura_csdsi": 17.780808870929686,
+      "diferenca_cloud_cover_pp": 2.219191129070314,
+      "tempo_processamento_s": 7.94227416603826
+    },
+    {
+      "cena": "cena_01",
+      "cloud_cover_catalogo": 20.0,
+      "t1": 1.0,
+      "t2_coef": 0.16666666666666666,
+      "t2": 389.2796724711225,
+      "cobertura_csdsi": 17.521702773250038,
+      "diferenca_cloud_cover_pp": 2.4782972267499623,
+      "tempo_processamento_s": 7.947518255095929
+    },
+    {
+      "cena": "cena_01",
+      "cloud_cover_catalogo": 20.0,
+      "t1": 1.0,
+      "t2_coef": 0.2,
+      "t2": 414.62848557227767,
+      "cobertura_csdsi": 17.163150375412332,
+      "diferenca_cloud_cover_pp": 2.8368496245876678,
+      "tempo_processamento_s": 8.03391365299467
+    },
+    {
+      "cena": "cena_01",
+      "cloud_cover_catalogo": 20.0,
+      "t1": 1.0,
+      "t2_coef": 0.25,
+      "t2": 452.65170522401024,
+      "cobertura_csdsi": 16.604827896707835,
+      "diferenca_cloud_cover_pp": 3.3951721032921647,
+      "tempo_processamento_s": 7.897539612953551
+    },
+    {
+      "cena": "cena_01",
+      "cloud_cover_catalogo": 20.0,
+      "t1": 1.0,
+      "t2_coef": 0.3333333333333333,
+      "t2": 516.023737976898,
+      "cobertura_csdsi": 15.58027224766688,
+      "diferenca_cloud_cover_pp": 4.41972775233312,
+      "tempo_processamento_s": 7.976520588970743
+    },
+    {
+      "cena": "cena_01",
+      "cloud_cover_catalogo": 20.0,
+      "t1": 1.0,
+      "t2_coef": 0.5,
+      "t2": 642.7678034826736,
+      "cobertura_csdsi": 13.026950626124357,
+      "diferenca_cloud_cover_pp": 6.973049373875643,
+      "tempo_processamento_s": 7.965155337005854
+    },
+    {
+      "cena": "cena_02",
+      "cloud_cover_catalogo": 30.0,
+      "t1": 1.0,
+      "t2_coef": 0.1,
+      "t2": 264.01130897671203,
+      "cobertura_csdsi": 18.467214943677828,
+      "diferenca_cloud_cover_pp": 11.532785056322172,
+      "tempo_processamento_s": 9.123693146975711
+    },
+    {
+      "cena": "cena_02",
+      "cloud_cover_catalogo": 30.0,
+      "t1": 1.0,
+      "t2_coef": 0.1111111111111111,
+      "t2": 273.38153973008593,
+      "cobertura_csdsi": 18.02690165258268,
+      "diferenca_cloud_cover_pp": 11.97309834741732,
+      "tempo_processamento_s": 8.021359569043852
+    },
+    {
+      "cena": "cena_02",
+      "cloud_cover_catalogo": 30.0,
+      "t1": 1.0,
+      "t2_coef": 0.125,
+      "t2": 285.09432817180334,
+      "cobertura_csdsi": 17.4766847619045,
+      "diferenca_cloud_cover_pp": 12.523315238095499,
+      "tempo_processamento_s": 8.399098219932057
+    },
+    {
+      "cena": "cena_02",
+      "cloud_cover_catalogo": 30.0,
+      "t1": 1.0,
+      "t2_coef": 0.14285714285714285,
+      "t2": 300.1536275968686,
+      "cobertura_csdsi": 16.79073140799887,
+      "diferenca_cloud_cover_pp": 13.20926859200113,
+      "tempo_processamento_s": 9.245036663021892
+    },
+    {
+      "cena": "cena_02",
+      "cloud_cover_catalogo": 30.0,
+      "t1": 1.0,
+      "t2_coef": 0.16666666666666666,
+      "t2": 320.23269349695556,
+      "cobertura_csdsi": 15.934255240755887,
+      "diferenca_cloud_cover_pp": 14.065744759244113,
+      "tempo_processamento_s": 8.13543120410759
+    },
+    {
+      "cena": "cena_02",
+      "cloud_cover_catalogo": 30.0,
+      "t1": 1.0,
+      "t2_coef": 0.2,
+      "t2": 348.3433857570774,
+      "cobertura_csdsi": 14.896315237578511,
+      "diferenca_cloud_cover_pp": 15.103684762421489,
+      "tempo_processamento_s": 9.217387162032537
+    },
+    {
+      "cena": "cena_02",
+      "cloud_cover_catalogo": 30.0,
+      "t1": 1.0,
+      "t2_coef": 0.25,
+      "t2": 390.50942414726,
+      "cobertura_csdsi": 13.639118213830256,
+      "diferenca_cloud_cover_pp": 16.36088178616974,
+      "tempo_processamento_s": 8.94878364505712
+    },
+    {
+      "cena": "cena_02",
+      "cloud_cover_catalogo": 30.0,
+      "t1": 1.0,
+      "t2_coef": 0.3333333333333333,
+      "t2": 460.78615479756445,
+      "cobertura_csdsi": 11.932953117373513,
+      "diferenca_cloud_cover_pp": 18.067046882626485,
+      "tempo_processamento_s": 8.134900257107802
+    },
+    {
+      "cena": "cena_02",
+      "cloud_cover_catalogo": 30.0,
+      "t1": 1.0,
+      "t2_coef": 0.5,
+      "t2": 601.3396160981733,
+      "cobertura_csdsi": 9.044152323722379,
+      "diferenca_cloud_cover_pp": 20.95584767627762,
+      "tempo_processamento_s": 8.907342843944207
+    },
+    {
+      "cena": "cena_03",
+      "cloud_cover_catalogo": 40.0,
+      "t1": 1.0,
+      "t2_coef": 0.1,
+      "t2": 495.1039808058739,
+      "cobertura_csdsi": 34.41807034644479,
+      "diferenca_cloud_cover_pp": 5.581929653555207,
+      "tempo_processamento_s": 8.401181125896983
+    },
+    {
+      "cena": "cena_03",
+      "cloud_cover_catalogo": 40.0,
+      "t1": 1.0,
+      "t2_coef": 0.1111111111111111,
+      "t2": 501.6212156107397,
+      "cobertura_csdsi": 34.174037041983816,
+      "diferenca_cloud_cover_pp": 5.825962958016184,
+      "tempo_processamento_s": 9.086187315057032
+    },
+    {
+      "cena": "cena_03",
+      "cloud_cover_catalogo": 40.0,
+      "t1": 1.0,
+      "t2_coef": 0.125,
+      "t2": 509.7677591168218,
+      "cobertura_csdsi": 33.86661163097109,
+      "diferenca_cloud_cover_pp": 6.133388369028907,
+      "tempo_processamento_s": 10.505470691947266
+    },
+    {
+      "cena": "cena_03",
+      "cloud_cover_catalogo": 40.0,
+      "t1": 1.0,
+      "t2_coef": 0.14285714285714285,
+      "t2": 520.2418864817846,
+      "cobertura_csdsi": 33.48727423469297,
+      "diferenca_cloud_cover_pp": 6.512725765307032,
+      "tempo_processamento_s": 8.567218835931271
+    },
+    {
+      "cena": "cena_03",
+      "cloud_cover_catalogo": 40.0,
+      "t1": 1.0,
+      "t2_coef": 0.16666666666666666,
+      "t2": 534.2073896350685,
+      "cobertura_csdsi": 32.97179478846672,
+      "diferenca_cloud_cover_pp": 7.028205211533283,
+      "tempo_processamento_s": 9.253467355971225
+    },
+    {
+      "cena": "cena_03",
+      "cloud_cover_catalogo": 40.0,
+      "t1": 1.0,
+      "t2_coef": 0.2,
+      "t2": 553.7590940496657,
+      "cobertura_csdsi": 32.25070567043334,
+      "diferenca_cloud_cover_pp": 7.749294329566659,
+      "tempo_processamento_s": 10.313047499977984
+    },
+    {
+      "cena": "cena_03",
+      "cloud_cover_catalogo": 40.0,
+      "t1": 1.0,
+      "t2_coef": 0.25,
+      "t2": 583.0866506715615,
+      "cobertura_csdsi": 31.19297803330385,
+      "diferenca_cloud_cover_pp": 8.807021966696151,
+      "tempo_processamento_s": 8.515966432983987
+    },
+    {
+      "cena": "cena_03",
+      "cloud_cover_catalogo": 40.0,
+      "t1": 1.0,
+      "t2_coef": 0.3333333333333333,
+      "t2": 631.9659117080547,
+      "cobertura_csdsi": 29.44542974319249,
+      "diferenca_cloud_cover_pp": 10.554570256807509,
+      "tempo_processamento_s": 9.664832293987274
+    },
+    {
+      "cena": "cena_03",
+      "cloud_cover_catalogo": 40.0,
+      "t1": 1.0,
+      "t2_coef": 0.5,
+      "t2": 729.7244337810411,
+      "cobertura_csdsi": 25.755590800530864,
+      "diferenca_cloud_cover_pp": 14.244409199469136,
+      "tempo_processamento_s": 10.1435245530447
+    },
+    {
+      "cena": "cena_04",
+      "cloud_cover_catalogo": 50.0,
+      "t1": 1.0,
+      "t2_coef": 0.1,
+      "t2": 542.7850486934568,
+      "cobertura_csdsi": 40.06693448867652,
+      "diferenca_cloud_cover_pp": 9.933065511323477,
+      "tempo_processamento_s": 9.518774882075377
+    },
+    {
+      "cena": "cena_04",
+      "cloud_cover_catalogo": 50.0,
+      "t1": 1.0,
+      "t2_coef": 0.1111111111111111,
+      "t2": 548.7136283392166,
+      "cobertura_csdsi": 39.97337293522141,
+      "diferenca_cloud_cover_pp": 10.026627064778587,
+      "tempo_processamento_s": 9.354604257037863
+    },
+    {
+      "cena": "cena_04",
+      "cloud_cover_catalogo": 50.0,
+      "t1": 1.0,
+      "t2_coef": 0.125,
+      "t2": 556.1243528964164,
+      "cobertura_csdsi": 39.85136683697746,
+      "diferenca_cloud_cover_pp": 10.148633163022538,
+      "tempo_processamento_s": 8.375208740006201
+    },
+    {
+      "cena": "cena_04",
+      "cloud_cover_catalogo": 50.0,
+      "t1": 1.0,
+      "t2_coef": 0.14285714285714285,
+      "t2": 565.6524273271018,
+      "cobertura_csdsi": 39.69540390290114,
+      "diferenca_cloud_cover_pp": 10.304596097098859,
+      "tempo_processamento_s": 9.991357397986576
+    },
+    {
+      "cena": "cena_04",
+      "cloud_cover_catalogo": 50.0,
+      "t1": 1.0,
+      "t2_coef": 0.16666666666666666,
+      "t2": 578.3565265680156,
+      "cobertura_csdsi": 39.484442482136615,
+      "diferenca_cloud_cover_pp": 10.515557517863385,
+      "tempo_processamento_s": 9.027822134085
+    },
+    {
+      "cena": "cena_04",
+      "cloud_cover_catalogo": 50.0,
+      "t1": 1.0,
+      "t2_coef": 0.2,
+      "t2": 596.142265505295,
+      "cobertura_csdsi": 39.18490411465759,
+      "diferenca_cloud_cover_pp": 10.815095885342409,
+      "tempo_processamento_s": 8.23189432208892
+    },
+    {
+      "cena": "cena_04",
+      "cloud_cover_catalogo": 50.0,
+      "t1": 1.0,
+      "t2_coef": 0.25,
+      "t2": 622.820873911214,
+      "cobertura_csdsi": 38.72014121980473,
+      "diferenca_cloud_cover_pp": 11.27985878019527,
+      "tempo_processamento_s": 9.998226134921424
+    },
+    {
+      "cena": "cena_04",
+      "cloud_cover_catalogo": 50.0,
+      "t1": 1.0,
+      "t2_coef": 0.3333333333333333,
+      "t2": 667.2852212544125,
+      "cobertura_csdsi": 37.901297691191665,
+      "diferenca_cloud_cover_pp": 12.098702308808335,
+      "tempo_processamento_s": 9.219174909987487
+    },
+    {
+      "cena": "cena_04",
+      "cloud_cover_catalogo": 50.0,
+      "t1": 1.0,
+      "t2_coef": 0.5,
+      "t2": 756.2139159408093,
+      "cobertura_csdsi": 36.06676333264579,
+      "diferenca_cloud_cover_pp": 13.933236667354208,
+      "tempo_processamento_s": 8.847909827018157
+    },
+    {
+      "cena": "cena_05",
+      "cloud_cover_catalogo": 60.0,
+      "t1": 1.0,
+      "t2_coef": 0.1,
+      "t2": 470.47103669249026,
+      "cobertura_csdsi": 41.60403659426093,
+      "diferenca_cloud_cover_pp": 18.395963405739067,
+      "tempo_processamento_s": 8.404806880978867
+    },
+    {
+      "cena": "cena_05",
+      "cloud_cover_catalogo": 60.0,
+      "t1": 1.0,
+      "t2_coef": 0.1111111111111111,
+      "t2": 477.2923819185089,
+      "cobertura_csdsi": 41.27409780073509,
+      "diferenca_cloud_cover_pp": 18.725902199264908,
+      "tempo_processamento_s": 8.998618777026422
+    },
+    {
+      "cena": "cena_05",
+      "cloud_cover_catalogo": 60.0,
+      "t1": 1.0,
+      "t2_coef": 0.125,
+      "t2": 485.8190634510322,
+      "cobertura_csdsi": 40.86094910534355,
+      "diferenca_cloud_cover_pp": 19.13905089465645,
+      "tempo_processamento_s": 11.800454008975066
+    },
+    {
+      "cena": "cena_05",
+      "cloud_cover_catalogo": 60.0,
+      "t1": 1.0,
+      "t2_coef": 0.14285714285714285,
+      "t2": 496.7819397071336,
+      "cobertura_csdsi": 40.30675047972234,
+      "diferenca_cloud_cover_pp": 19.69324952027766,
+      "tempo_processamento_s": 9.277070408919826
+    },
+    {
+      "cena": "cena_05",
+      "cloud_cover_catalogo": 60.0,
+      "t1": 1.0,
+      "t2_coef": 0.16666666666666666,
+      "t2": 511.3991080486021,
+      "cobertura_csdsi": 39.53814549966046,
+      "diferenca_cloud_cover_pp": 20.46185450033954,
+      "tempo_processamento_s": 9.106326094013639
+    },
+    {
+      "cena": "cena_05",
+      "cloud_cover_catalogo": 60.0,
+      "t1": 1.0,
+      "t2_coef": 0.2,
+      "t2": 531.863143726658,
+      "cobertura_csdsi": 38.365783996728084,
+      "diferenca_cloud_cover_pp": 21.634216003271916,
+      "tempo_processamento_s": 11.341146423015743
+    },
+    {
+      "cena": "cena_05",
+      "cloud_cover_catalogo": 60.0,
+      "t1": 1.0,
+      "t2_coef": 0.25,
+      "t2": 562.5591972437419,
+      "cobertura_csdsi": 36.37805708025563,
+      "diferenca_cloud_cover_pp": 23.62194291974437,
+      "tempo_processamento_s": 9.109384946059436
+    },
+    {
+      "cena": "cena_05",
+      "cloud_cover_catalogo": 60.0,
+      "t1": 1.0,
+      "t2_coef": 0.3333333333333333,
+      "t2": 613.7192864388817,
+      "cobertura_csdsi": 32.44388401208413,
+      "diferenca_cloud_cover_pp": 27.556115987915867,
+      "tempo_processamento_s": 9.242810562020168
+    },
+    {
+      "cena": "cena_05",
+      "cloud_cover_catalogo": 60.0,
+      "t1": 1.0,
+      "t2_coef": 0.5,
+      "t2": 716.0394648291613,
+      "cobertura_csdsi": 22.72281811038906,
+      "diferenca_cloud_cover_pp": 37.277181889610944,
+      "tempo_processamento_s": 11.666115997941233
+    },
+    {
+      "cena": "cena_06",
+      "cloud_cover_catalogo": 70.0,
+      "t1": 1.0,
+      "t2_coef": 0.1,
+      "t2": 498.7781129408327,
+      "cobertura_csdsi": 31.841526997228154,
+      "diferenca_cloud_cover_pp": 38.15847300277184,
+      "tempo_processamento_s": 8.201566184055991
+    },
+    {
+      "cena": "cena_06",
+      "cloud_cover_catalogo": 70.0,
+      "t1": 1.0,
+      "t2_coef": 0.1111111111111111,
+      "t2": 505.24998808971134,
+      "cobertura_csdsi": 31.527305157821985,
+      "diferenca_cloud_cover_pp": 38.472694842178015,
+      "tempo_processamento_s": 10.461975620011799
+    },
+    {
+      "cena": "cena_06",
+      "cloud_cover_catalogo": 70.0,
+      "t1": 1.0,
+      "t2_coef": 0.125,
+      "t2": 513.3398320258095,
+      "cobertura_csdsi": 31.14605996922309,
+      "diferenca_cloud_cover_pp": 38.85394003077691,
+      "tempo_processamento_s": 18.78119797690306
+    },
+    {
+      "cena": "cena_06",
+      "cloud_cover_catalogo": 70.0,
+      "t1": 1.0,
+      "t2_coef": 0.14285714285714285,
+      "t2": 523.7410599436502,
+      "cobertura_csdsi": 30.66515666604321,
+      "diferenca_cloud_cover_pp": 39.33484333395679,
+      "tempo_processamento_s": 10.734282246092334
+    },
+    {
+      "cena": "cena_06",
+      "cloud_cover_catalogo": 70.0,
+      "t1": 1.0,
+      "t2_coef": 0.16666666666666666,
+      "t2": 537.6093638341043,
+      "cobertura_csdsi": 30.023767097281212,
+      "diferenca_cloud_cover_pp": 39.97623290271879,
+      "tempo_processamento_s": 15.095736608025618
+    },
+    {
+      "cena": "cena_06",
+      "cloud_cover_catalogo": 70.0,
+      "t1": 1.0,
+      "t2_coef": 0.2,
+      "t2": 557.0249892807402,
+      "cobertura_csdsi": 29.154788924485786,
+      "diferenca_cloud_cover_pp": 40.845211075514214,
+      "tempo_processamento_s": 8.811617095954716
+    },
+    {
+      "cena": "cena_06",
+      "cloud_cover_catalogo": 70.0,
+      "t1": 1.0,
+      "t2_coef": 0.25,
+      "t2": 586.1484274506939,
+      "cobertura_csdsi": 27.915824422290704,
+      "diferenca_cloud_cover_pp": 42.084175577709296,
+      "tempo_processamento_s": 8.985026309033856
+    },
+    {
+      "cena": "cena_06",
+      "cloud_cover_catalogo": 70.0,
+      "t1": 1.0,
+      "t2_coef": 0.3333333333333333,
+      "t2": 634.6874910672834,
+      "cobertura_csdsi": 25.970314488026787,
+      "diferenca_cloud_cover_pp": 44.02968551197321,
+      "tempo_processamento_s": 11.79885576304514
+    },
+    {
+      "cena": "cena_06",
+      "cloud_cover_catalogo": 70.0,
+      "t1": 1.0,
+      "t2_coef": 0.5,
+      "t2": 731.7656183004626,
+      "cobertura_csdsi": 22.447991433197483,
+      "diferenca_cloud_cover_pp": 47.55200856680251,
+      "tempo_processamento_s": 9.767592604039237
+    },
+    {
+      "cena": "cena_07",
+      "cloud_cover_catalogo": 80.0,
+      "t1": 1.0,
+      "t2_coef": 0.1,
+      "t2": 630.7858586447566,
+      "cobertura_csdsi": 42.33492551798205,
+      "diferenca_cloud_cover_pp": 37.66507448201795,
+      "tempo_processamento_s": 8.992620073026046
+    },
+    {
+      "cena": "cena_07",
+      "cloud_cover_catalogo": 80.0,
+      "t1": 1.0,
+      "t2_coef": 0.1111111111111111,
+      "t2": 635.6280085380312,
+      "cobertura_csdsi": 41.9419451508918,
+      "diferenca_cloud_cover_pp": 38.0580548491082,
+      "tempo_processamento_s": 11.625916177988984
+    },
+    {
+      "cena": "cena_07",
+      "cloud_cover_catalogo": 80.0,
+      "t1": 1.0,
+      "t2_coef": 0.125,
+      "t2": 641.6806959046245,
+      "cobertura_csdsi": 41.453341016457664,
+      "diferenca_cloud_cover_pp": 38.546658983542336,
+      "tempo_processamento_s": 12.39617620408535
+    },
+    {
+      "cena": "cena_07",
+      "cloud_cover_catalogo": 80.0,
+      "t1": 1.0,
+      "t2_coef": 0.14285714285714285,
+      "t2": 649.4627225188158,
+      "cobertura_csdsi": 40.83772306227585,
+      "diferenca_cloud_cover_pp": 39.16227693772415,
+      "tempo_processamento_s": 10.45733795198612
+    },
+    {
+      "cena": "cena_07",
+      "cloud_cover_catalogo": 80.0,
+      "t1": 1.0,
+      "t2_coef": 0.16666666666666666,
+      "t2": 659.8387580044042,
+      "cobertura_csdsi": 40.02517609281806,
+      "diferenca_cloud_cover_pp": 39.97482390718194,
+      "tempo_processamento_s": 11.453321640030481
+    },
+    {
+      "cena": "cena_07",
+      "cloud_cover_catalogo": 80.0,
+      "t1": 1.0,
+      "t2_coef": 0.2,
+      "t2": 674.365207684228,
+      "cobertura_csdsi": 38.93615554446633,
+      "diferenca_cloud_cover_pp": 41.06384445553367,
+      "tempo_processamento_s": 11.376190147944726
+    },
+    {
+      "cena": "cena_07",
+      "cloud_cover_catalogo": 80.0,
+      "t1": 1.0,
+      "t2_coef": 0.25,
+      "t2": 696.1548822039638,
+      "cobertura_csdsi": 37.36677629576095,
+      "diferenca_cloud_cover_pp": 42.63322370423905,
+      "tempo_processamento_s": 9.647924029035494
+    },
+    {
+      "cena": "cena_07",
+      "cloud_cover_catalogo": 80.0,
+      "t1": 1.0,
+      "t2_coef": 0.3333333333333333,
+      "t2": 732.4710064035233,
+      "cobertura_csdsi": 34.919115449469004,
+      "diferenca_cloud_cover_pp": 45.080884550530996,
+      "tempo_processamento_s": 11.542620609980077
+    },
+    {
+      "cena": "cena_07",
+      "cloud_cover_catalogo": 80.0,
+      "t1": 1.0,
+      "t2_coef": 0.5,
+      "t2": 805.1032548026426,
+      "cobertura_csdsi": 30.479088868986803,
+      "diferenca_cloud_cover_pp": 49.52091113101319,
+      "tempo_processamento_s": 9.076526661985554
+    },
+    {
+      "cena": "cena_08",
+      "cloud_cover_catalogo": 90.0,
+      "t1": 1.0,
+      "t2_coef": 0.1,
+      "t2": 577.555003326735,
+      "cobertura_csdsi": 42.69150045598,
+      "diferenca_cloud_cover_pp": 47.30849954402,
+      "tempo_processamento_s": 9.228472564020194
+    },
+    {
+      "cena": "cena_08",
+      "cloud_cover_catalogo": 90.0,
+      "t1": 1.0,
+      "t2_coef": 0.1111111111111111,
+      "t2": 583.0543242733186,
+      "cobertura_csdsi": 42.005547830886776,
+      "diferenca_cloud_cover_pp": 47.994452169113224,
+      "tempo_processamento_s": 9.869327694992535
+    },
+    {
+      "cena": "cena_08",
+      "cloud_cover_catalogo": 90.0,
+      "t1": 1.0,
+      "t2_coef": 0.125,
+      "t2": 589.928475456548,
+      "cobertura_csdsi": 41.17218641981072,
+      "diferenca_cloud_cover_pp": 48.82781358018928,
+      "tempo_processamento_s": 12.151751401950605
+    },
+    {
+      "cena": "cena_08",
+      "cloud_cover_catalogo": 90.0,
+      "t1": 1.0,
+      "t2_coef": 0.14285714285714285,
+      "t2": 598.7666698349857,
+      "cobertura_csdsi": 40.07828011003012,
+      "diferenca_cloud_cover_pp": 49.92171988996988,
+      "tempo_processamento_s": 9.020788772962987
+    },
+    {
+      "cena": "cena_08",
+      "cloud_cover_catalogo": 90.0,
+      "t1": 1.0,
+      "t2_coef": 0.16666666666666666,
+      "t2": 610.5509290062362,
+      "cobertura_csdsi": 38.677137716451064,
+      "diferenca_cloud_cover_pp": 51.322862283548936,
+      "tempo_processamento_s": 9.820821905042976
+    },
+    {
+      "cena": "cena_08",
+      "cloud_cover_catalogo": 90.0,
+      "t1": 1.0,
+      "t2_coef": 0.2,
+      "t2": 627.0488918459866,
+      "cobertura_csdsi": 36.76118004143893,
+      "diferenca_cloud_cover_pp": 53.23881995856107,
+      "tempo_processamento_s": 12.187291220994666
+    },
+    {
+      "cena": "cena_08",
+      "cloud_cover_catalogo": 90.0,
+      "t1": 1.0,
+      "t2_coef": 0.25,
+      "t2": 651.7958361056126,
+      "cobertura_csdsi": 34.00445250604614,
+      "diferenca_cloud_cover_pp": 55.99554749395386,
+      "tempo_processamento_s": 9.297937210067175
+    },
+    {
+      "cena": "cena_08",
+      "cloud_cover_catalogo": 90.0,
+      "t1": 1.0,
+      "t2_coef": 0.3333333333333333,
+      "t2": 693.0407432049889,
+      "cobertura_csdsi": 29.747629862870852,
+      "diferenca_cloud_cover_pp": 60.25237013712915,
+      "tempo_processamento_s": 10.515083034988493
+    },
+    {
+      "cena": "cena_08",
+      "cloud_cover_catalogo": 90.0,
+      "t1": 1.0,
+      "t2_coef": 0.5,
+      "t2": 775.5305574037417,
+      "cobertura_csdsi": 21.800925773475598,
+      "diferenca_cloud_cover_pp": 68.1990742265244,
+      "tempo_processamento_s": 10.818660408025607
+    }
+  ]
+}
