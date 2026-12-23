@@ -102,7 +102,10 @@ do Python) e exibidos no terminal com o prefixo `[tempo]`. São registrados:
 - tempo total de cada cena e da análise exploratória completa;
 - tempo de validação de cada cena CMASK e da validação completa.
 
-Os valores também são salvos no JSON de resultados, em `tempos_processamento_s`.
+Os valores também são salvos nos JSONs de resultados:
+
+- `resultados/resultados_t2_coef.json` (análise exploratória, com `tempos_processamento_s`);
+- `resultados/validacao_cmask.json` (validação CSD-SI × CMASK).
 
 ## Representação das máscaras
 

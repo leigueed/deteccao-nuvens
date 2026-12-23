@@ -1,4 +1,5 @@
 import glob
+import json
 import os
 import time
 
@@ -377,3 +378,34 @@ if __name__ == "__main__":
     for nome, r in resultados.items():
         print(f"{nome:<8} {r['tempo_processamento_s']:>10.2f}s")
     print(f"{'Total':<8} {tempo_total:>10.2f}s")
+
+    saida = {
+        "t1": T1,
+        "t2_coef": T2_COEF,
+        "tempo_total_s": tempo_total,
+        "cenas": {
+            nome: {
+                "pixels_validos": int(r["pixels_validos"]),
+                "tp": int(r["tp"]),
+                "tn": int(r["tn"]),
+                "fp": int(r["fp"]),
+                "fn": int(r["fn"]),
+                "cobertura_cmask_pct": float(r["cobertura_cmask"]),
+                "cobertura_csdsi_pct": float(r["cobertura_csdsi"]),
+                "acuracia": float(r["acuracia"]),
+                "precisao": float(r["precisao"]),
+                "recall": float(r["recall"]),
+                "f1": float(r["f1"]),
+                "iou": float(r["iou"]),
+                "tempo_processamento_s": float(r["tempo_processamento_s"]),
+            }
+            for nome, r in resultados.items()
+        },
+    }
+
+    os.makedirs("resultados", exist_ok=True)
+    caminho_saida = os.path.join("resultados", "validacao_cmask.json")
+    with open(caminho_saida, "w", encoding="utf-8") as arquivo:
+        json.dump(saida, arquivo, ensure_ascii=False, indent=2)
+
+    print(f"\nResultados salvos em: {caminho_saida}")
